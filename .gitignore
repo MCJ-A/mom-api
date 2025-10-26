@@ -1,0 +1,4 @@
+# .gitignore (en la carpeta mom-api)
+
+node_modules
+.env
